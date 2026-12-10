@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+*.tsbuildinfo
+
+# Environment files
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Runtime data & temp files
+data/
+tmp/
+*.log
+*.zip
+npm-debug.log*
+
+# AI Studio internal metadata & uploaded debug screenshots
+.aistudio/
+public/assets/aistudio/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
