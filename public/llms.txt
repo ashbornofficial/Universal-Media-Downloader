@@ -1,0 +1,43 @@
+# Ninja Downloader
+> Free, ultra-fast online social media video, Reels, Shorts, photo, and MP3 audio downloader at __SITE_URL__/.
+
+## Supported Platforms
+- YouTube (4K, 2K, 1080p, 720p MP4 Videos, YouTube Shorts, Playlists, 320kbps MP3 Audio via Turbo Streaming)
+- Instagram (Reels without login, Photos, Stories, Multi-slide Carousels)
+- TikTok (HD MP4 Videos without watermark, Photo Slideshows, MP3 Audio)
+- Facebook (1080p HD Videos, Facebook Reels, fb.watch links)
+- Pinterest (HD Video Pins, High-Res Images, Idea Pins, GIFs)
+- X / Twitter (HD MP4 Videos, GIFs, Multi-media Tweets)
+- Reddit (v.redd.it HD Videos merged with Sound, Galleries, GIFs)
+- Spotify (Tracks, Playlists, MP3 Audio, High-Res Album Cover Art)
+- Threads (Meta Threads Videos, Photos, Multi-media Carousels)
+- Snapchat (Spotlight HD Videos, Public Stories)
+- LinkedIn (Native HD MP4 Videos, Keynote Posts)
+
+## Key Features
+- Turbo direct-stream YouTube downloads in 4K, 2K, 1080p, 720p, and MP3
+- Zero watermarks and original CDN media quality
+- Works on Android, iOS, Windows, macOS, and Linux — no app install or login required
+- Fast Progressive Web App (PWA) with Dark and Light glass themes
+- 100% free, private, and secure
+
+## Canonical Pages
+- [Homepage — Free Video Downloader](__SITE_URL__/)
+- [YouTube Video, Shorts & MP3 Downloader](__SITE_URL__/youtube-downloader)
+- [Instagram Reels & Photo Downloader](__SITE_URL__/instagram-downloader)
+- [TikTok No-Watermark Video Downloader](__SITE_URL__/tiktok-downloader)
+- [Facebook Video & Reels Downloader](__SITE_URL__/facebook-downloader)
+- [Pinterest Video & Image Downloader](__SITE_URL__/pinterest-downloader)
+- [X (Twitter) Video & GIF Downloader](__SITE_URL__/x-downloader)
+- [Reddit Video Downloader with Sound](__SITE_URL__/reddit-downloader)
+- [Spotify to MP3 Downloader](__SITE_URL__/spotify-downloader)
+- [Threads Video & Photo Downloader](__SITE_URL__/threads-downloader)
+- [Snapchat Spotlight Downloader](__SITE_URL__/snapchat-downloader)
+- [LinkedIn Video Downloader](__SITE_URL__/linkedin-downloader)
+- [FAQ](__SITE_URL__/faq)
+- [About](__SITE_URL__/about)
+- [Contact](__SITE_URL__/contact)
+- [Privacy Policy](__SITE_URL__/privacy-policy)
+- [Terms of Service](__SITE_URL__/terms)
+- [Cookie Policy](__SITE_URL__/cookie-policy)
+- [DMCA](__SITE_URL__/dmca)
